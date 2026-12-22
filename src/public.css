@@ -5,6 +5,8 @@
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #000; font: 700 30px Georgia, 'Times New Roman', serif; }
 .brand img { height: 60px; }
 .site-head nav { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; }
+.public .site-head nav { width: auto; flex-direction: row; align-items: center; }
+.public .site-head nav > :not(.signin), .public .menu-toggle { display: none; }
 .site-head nav a, .drop > button { display: block; padding: 9px 16px; border: 0; border-radius: 8px; background: none; color: #555b66; text-decoration: none; font: inherit; font-size: 15px; white-space: nowrap; }
 .site-head nav a.active { background: #111216; color: #fff; }
 .site-head nav a.signin { margin-left: 16px; border: 1px solid #dde0e5; border-radius: 999px; }
@@ -37,6 +39,9 @@ main.block { min-height: 55vh; }
 .split { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
 .split > * { flex: 1 1 380px; min-width: 0; }
 .split > img { width: 100%; border-radius: 8px; }
+.motto-layout > img { flex-basis: calc(48% - 24px); }
+.motto-content { display: flex; flex-direction: column; gap: 32px; }
+.motto-content > div { min-width: 0; }
 .motto { font-size: clamp(30px, 4vw, 45px); font-weight: 700; color: #111216; margin: 8px 0 16px; }
 .feature { display: flex; gap: 16px; margin-bottom: 20px; }
 .feature > span { flex: 0 0 44px; height: 44px; display: grid; place-items: center; background: #f1f2f4; border-radius: 8px; font-size: 20px; }
@@ -46,7 +51,9 @@ main.block { min-height: 55vh; }
 .cta { display: inline-block; padding: 14px 32px; border-radius: 8px; background: #111216; color: #fff; text-decoration: none; font-size: 18px; }
 .centre { text-align: center; padding-top: 112px; padding-bottom: 112px; }
 .centre p { margin: 16px 0 24px; }
-.site-foot { text-align: center; border-top: 1px solid #e3e5e9; padding: 32px 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 80px; }
+.site-foot { text-align: center; border-top: 1px solid #e3e5e9; padding: 32px 16px; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 12px 80px; }
+.footer-address { flex: 1 1 400px; text-align: left; }
+.footer-contact { margin-left: auto; text-align: right; }
 .site-foot small { flex-basis: 100%; }
 .site-foot a, address a { color: inherit; }
 @media (max-width: 1100px) {
@@ -60,4 +67,12 @@ main.block { min-height: 55vh; }
   .site-head { min-height: 70px; padding-right: 12px; }
   .public .hero { min-height: calc(100vh - 70px); }
   .welcome > img + .welcome-card { position: relative; left: 0; top: 0; margin: -24px auto 0; }
+}
+@media (max-width: 700px) {
+  .motto-layout > img,
+  .motto-layout > .motto-content { flex-basis: 100%; }
+  .motto-content { gap: 24px; }
+  .footer-address,
+  .footer-contact { flex-basis: 100%; }
+  .footer-contact { margin-left: 0; text-align: left; }
 }

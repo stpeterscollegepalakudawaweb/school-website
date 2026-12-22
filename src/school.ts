@@ -14,8 +14,11 @@ export const school = {
     message: 'Education is not only about knowledge, but also about values and discipline. At Palakudawa St. Peter College, we guide our students to become confident and responsible individuals.',
   },
   motto: {
-    text: 'පඤ්ඤා නරානං රතනං',
+    text: 'ගුණ නැණ සපිරි රට දැයට හිතැති අභීත දරු පරපුරක් බිහි කිරීම',
     meaning: 'This phrase teaches that among all the things people may possess, such as wealth, power, or status, wisdom is considered the highest and most precious quality. It highlights that knowledge, understanding, and right judgment guide a person to make good decisions and live a meaningful life.',
+  },
+  vision: {
+    text: '21 වන සියවසේ අපගේ දරුවා දරුවන් පුළුල් වූත් සංකීර්ණ වූත් වැඩ ලෝකයට එලියෙන් අවතීර්ණව,',
   },
   highlights: [
     ['★', 'Qualified & Dedicated Teachers', 'Our school has a team of skilled and committed teachers who use strong subject knowledge and modern teaching methods to support student learning and help every child reach their full potential.'],
@@ -23,5 +26,5 @@ export const school = {
     ['♥', 'Strong Academic & Sports Achievements', 'Our institution proudly balances excellence in academics and sports. Students achieve strong academic results while excelling in sports at school, zonal, and national levels, developing confident and well-rounded individuals ready for the future.'],
   ],
   intakeYear: 2026,
-  studentCount: '2,000',
+  studentCount: '100',
 }

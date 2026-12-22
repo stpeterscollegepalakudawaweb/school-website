@@ -42,11 +42,14 @@ export default function PublicLayout() {
       </header>
       <Outlet />
       <footer className="site-foot">
-        <p>{school.address}</p>
-        <p>
+        <div className="footer-address">
+          St Peters Sinhala College, Palakudawa, Thalavila Church, Sri Lanka<br />
+          (North Western Province)
+        </div>
+        <div className="footer-contact">
           <a href={`tel:${school.phone.replace(/\s/g, '')}`}>{school.phone}</a><br />
           <a href={`mailto:${school.email}`}>{school.email}</a>
-        </p>
+        </div>
         <small>© {new Date().getFullYear()} {school.name}</small>
       </footer>
     </div>

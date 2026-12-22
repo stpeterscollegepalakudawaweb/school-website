@@ -37,12 +37,19 @@ export default function Home() {
       </section>
 
       <section className="tint">
-        <div className="block split">
+        <div className="block split motto-layout">
           <Photo file="motto.jpg" alt="" />
-          <div>
-            <h2>School Motto</h2>
-            <p className="motto" lang="si">{school.motto.text}</p>
-            <p>{school.motto.meaning}</p>
+          <div className="motto-content">
+            <div>
+              <h2>School Vision</h2>
+              <p className="motto" lang="si">{school.motto.text}</p>
+              {/* <p>{school.motto.meaning}</p> */}
+            </div>
+            {/* <div> */}
+              {/* <h2>School Mission</h2> */}
+              {/* <p className="motto" lang="si">{school.vision.text}</p> */}
+              {/* <p>{school.motto.meaning}</p> */}
+            {/* </div> */}
           </div>
         </div>
       </section>
@@ -58,14 +65,14 @@ export default function Home() {
         <Photo file="highlights.jpg" alt="" />
       </section>
 
-      <section className="intake">
+      {/* <section className="intake">
         <p>Intake {school.intakeYear}</p>
         <h2>Apply for A/L Admission</h2>
         <Link className="cta" to="/al-registration">Apply Now</Link>
-      </section>
+      </section> */}
 
       <section className="block centre">
-        <h2>{school.studentCount} students<br />have chosen our college for their academic journey.</h2>
+        <h2>More than {school.studentCount} students<br />have chosen our college for their academic journey.</h2>
         <p>Entrust us with your education and pursue your career with confidence</p>
         <Link className="cta" to="/contact">Contact us</Link>
       </section>
