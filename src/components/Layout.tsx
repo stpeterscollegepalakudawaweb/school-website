@@ -19,7 +19,9 @@ export default function Layout() {
   )
 
   const parent = profile.role === 'parent'
-  const title = pathname === '/app' ? '📊 Dashboard' : parent ? '👶 මගේ දරුවා' : '🎓 ශිෂ්‍යයන්'
+  const title = pathname === '/app' ? '📊 Dashboard'
+    : pathname === '/app/teachers' ? '👩‍🏫 ගුරුවරු'
+    : parent ? '👶 මගේ දරුවා' : '🎓 ශිෂ්‍යයන්'
   return (
     <div className="shell">
       <aside className="side">
@@ -32,6 +34,7 @@ export default function Layout() {
         <nav>
           {!parent && <NavLink to="/app" end>📊 Dashboard</NavLink>}
           <NavLink to="/app/students">{parent ? '👶 මගේ දරුවා' : '🎓 ශිෂ්‍යයන්'}</NavLink>
+          {profile.role === 'admin' && <NavLink to="/app/teachers">👩‍🏫 ගුරුවරු</NavLink>}
           {!parent && SOON.map((label) => <span key={label} title="තවම සකස් කර නැත">{label}<em>soon</em></span>)}
         </nav>
         <button className="logout" onClick={signOut}>🚪 ලොගවුට්</button>

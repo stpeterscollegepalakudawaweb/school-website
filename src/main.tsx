@@ -12,6 +12,7 @@ import Login from './pages/Login'
 import Layout from './components/Layout'
 import Summary from './pages/Summary'
 import Students from './pages/Students'
+import Teachers from './pages/Teachers'
 import './styles.css'
 
 createRoot(document.getElementById('root')!).render(
@@ -36,6 +37,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/app" element={<Layout />}>
             <Route index element={<Summary />} />
             <Route path="students" element={<Students />} />
+            <Route path="teachers" element={<Teachers />} />
           </Route>
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

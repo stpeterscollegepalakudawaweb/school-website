@@ -11,3 +11,13 @@ export interface Student {
   id: string; adm_no: string; name: string; grade: string | null; cls: string | null
   father_name: string | null; father_phone: string | null
 }
+
+export interface Teacher {
+  id: string
+  profile_id: string | null
+  name: string
+  subject: string | null
+  phone: string | null
+  email: string | null
+  class_in_charge: string | null
+}
